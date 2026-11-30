@@ -1,0 +1,5 @@
+torch==2.5.1
+numpy==1.26.4
+tqdm==4.66.5
+matplotlib==3.9.2
+tokenizers==0.21.0
